@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Campro s.r.o. Trnava | Elektroinštalácie, Fotovoltika</title>
+  <meta name="description" content="Kontaktujte nás pre profesionálne elektroinštalácie, fotovoltiku a stavebné práce v Trnave. Tel: +421 905 602 690, Email: campro@campro.sk. Nezáväzná ponuka zadarmo!">
+  <link rel="canonical" href="https://campro.sk/kontakt">
+  <link rel="icon" href="assets/img/favicon.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="header__logo" aria-label="Campro domov"><img src="assets/img/logo.png" alt="Campro Logo"></a>
+    <nav class="nav" aria-label="Hlavná navigácia">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Domov</a></li>
+        <li><a class="nav__link" href="elektroinstalacie.html">Elektroinštalácie</a></li>
+        <li><a class="nav__link" href="fotovoltika.html">Fotovoltika &amp; nabíjačky</a></li>
+        <li><a class="nav__link" href="blog.html">Blog</a></li>
+        <li><a class="nav__link is-active" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="burger" aria-label="Otvoriť menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobilná navigácia">
+    <ul>
+      <li><a href="index.html">Domov</a></li>
+      <li><a href="elektroinstalacie.html">Elektroinštalácie</a></li>
+      <li><a href="fotovoltika.html">Fotovoltika &amp; nabíjačky</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a class="is-active" href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO (podstránka) ============ -->
+  <section class="hero hero--sub hero--contact">
+    <div class="hero__slides" aria-hidden="true">
+      <img src="assets/img/iStock-1349360708.webp" alt="" class="is-active">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="container hero__content">
+      <h1 class="hero__title">Kontakt</h1>
+    </div>
+  </section>
+
+  <!-- ============ KONTAKT ============ -->
+  <section class="contact">
+    <div class="container contact__grid">
+      <div class="contact-form reveal">
+        <h2>Máte záujem alebo potrebujete poradiť?</h2>
+        <p class="contact-form__lead">Napíšte nám a&nbsp;radi vám pomôžeme.</p>
+        <form class="form" method="post">
+          <div class="form__row">
+            <label>Meno *<input type="text" name="name" autocomplete="name" required></label>
+            <label>Email *<input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <label>Telefón<input type="tel" name="phone" autocomplete="tel"></label>
+          <label>Predmet<input type="text" name="subject"></label>
+          <label>Správa *<textarea name="message" rows="6" required></textarea></label>
+          <button type="submit" class="btn btn--primary">Odoslať správu</button>
+        </form>
+      </div>
+
+      <div class="contact__info reveal" style="--delay:80ms">
+          <div class="contact-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Adresa</h3>
+            <p>Ulica Jána Hajdóczyho 797/48<br>917 01 Trnava<br>Slovenská republika</p>
+          </div>
+          <div class="contact-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Telefón</h3>
+            <p><a href="tel:+421905602690">+421 905 602 690</a><br><a href="tel:+421908758701">+421 908 758 701</a></p>
+          </div>
+          <div class="contact-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>Email</h3>
+            <p><a href="mailto:campro@campro.sk">campro@campro.sk</a></p>
+          </div>
+          <div class="contact-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Otváracie hodiny</h3>
+            <ul class="contact-card__hours">
+              <li><span>Pondelok:</span> 8:00 – 17:00</li>
+              <li><span>Utorok:</span> 8:00 – 17:00</li>
+              <li><span>Streda:</span> 8:00 – 17:00</li>
+              <li><span>Štvrtok:</span> 8:00 – 17:00</li>
+              <li><span>Piatok:</span> 8:00 – 17:00</li>
+              <li><span>Sobota:</span> podľa potreby a želania zákazníkov</li>
+              <li><span>Nedeľa:</span> podľa potreby a želania zákazníkov</li>
+            </ul>
+          </div>
+          <div class="contact-card contact-card--company">
+            <h3>Obchodné údaje</h3>
+            <p>IČO: 47581158<br>DIČ: 2023989286<br>IČ DPH: SK2023989286<br>Registrácia: podľa §4, registrácia od 7.4.2014</p>
+          </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <img src="assets/img/logo.png" alt="Campro Logo" class="footer__logo">
+        <p class="footer__about">Elektroinštalácie, fotovoltika a nabíjacie stanice v Trnave a okolí. Dôraz na kvalitu, bezpečnosť a férový prístup.</p>
+      </div>
+      <div>
+        <h3>Stránky</h3>
+        <nav class="footer__links">
+          <a href="index.html">Domov</a><a href="elektroinstalacie.html">Elektroinštalácie</a><a href="fotovoltika.html">Fotovoltika &amp; nabíjačky</a><a href="blog.html">Blog</a><a href="kontakt.html">Kontakt</a>
+        </nav>
+      </div>
+      <div>
+        <h3>Kontakt</h3>
+        <div class="footer__contact">
+          <a href="mailto:campro@campro.sk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>campro@campro.sk</a>
+          <a href="tel:+421905602690"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+421 905 602 690</a>
+          <a href="tel:+421908758701"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+421 908 758 701</a>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/campro.sk" target="_blank" rel="noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.instagram.com/campro_s.r.o/" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><path d="M17.5 6.5h0"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2024</span> Campro s.r.o. Všetky práva vyhradené.</p>
+      <a href="#">Ochrana osobných údajov</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
